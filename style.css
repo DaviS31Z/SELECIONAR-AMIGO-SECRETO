@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Varela+Round&display=swap');
+
+:root {
+    --color-primary: #ff0000;
+    --color-secondary: #859379;
+    --color-tertiary: #000000;
+    --color-button: #bac60d;
+    --color-button-hover: #ffee00;
+    --color-text: #000000;
+    --color-white: #ffffff;
+
+    --font-texto: "Montserrat", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: var(--color-primary);
+    background-image: url(assets/fundo.png);
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+.header-banner {
+    flex: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0 0;
+}
+
+.input-section {
+    flex: 60%;
+    background-color: var(--color-secondary);
+    border-radius: 14rem 14rem 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0 50px 0;
+    width: 100%;
+}
+
+.logo {
+    width: 30%;
+    justify-content: center;
+}
+
+.section-title {
+    font-family: var(--font-texto);
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-tertiary);
+    margin: 10px 0;
+    text-align: center;
+}
+
+.input-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.input-name {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #000;
+    border-radius: 25px 0 0 25px;
+    font-size: 16px;
+}
+
+.button-container {
+    width: 300px;
+    justify-content: center;
+}
+
+.input-title {
+    flex: 1;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #333;
+    border-right: none;
+    border-radius: 25px 0 0 25px;
+    font-family: var(--font-texto);
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+button {
+    padding: 15px 30px;
+    font-family: var(--font-texto);
+    font-size: 16px;
+    border: 2px solid #000;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.button-add {
+    background-color: var(--color-tertiary);
+    color: var(--color-white);
+    border-radius: 0 25px 25px 0;
+}
+
+.button-add:hover {
+    background-color: #0b8084;
+}
+
+ul {
+    list-style-type: none;
+    color: var(--color-text);
+    font-family: var(--font-texto);
+    font-size: 18px;
+    margin: 20px 0;
+    display: flex;
+}
+
+.lista {
+    font-family: var(--font-texto);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 23px 0 5px 0;
+    text-align: center;
+}
+
+.name-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    padding: 0 20rem;
+}
+
+.norma {
+    font-family: var(--font-texto);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--color-text);
+    margin: 0 0 16px 0;
+    text-align: center;
+}
+
+.formato {
+    border: 2px solid var(--color-text);
+    color: var(--color-text);
+    border-radius: 1rem;
+    padding: 1rem;
+}
+
+.formato:hover {
+    border: 2px solid var(--color-white);
+    color: var(--color-white);
+}
+
+.result-list {
+    margin-top: 15px;
+    color: var(--color-white);
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.button-draw {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 40px;
+    color: var(--color-white);
+    background-color: var(--color-button);
+    font-size: 16px;
+}
+
+.button-draw img {
+    width: 100%;
+}
+
+.button-draw:hover {
+    background-color: var(--color-button-hover);
+}
